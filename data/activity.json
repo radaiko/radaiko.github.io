@@ -1,6 +1,14 @@
 {
-  "generatedAt": "2026-11-28T08:04:37.559474+00:00",
+  "generatedAt": "2026-11-29T07:42:11.585064+00:00",
   "repos": [
+    {
+      "fullName": "radaiko/SnackPilot",
+      "name": "SnackPilot",
+      "owner": "radaiko",
+      "isOwn": true,
+      "commits": 419,
+      "lastActivity": "2026-11-28T08:12:40Z"
+    },
     {
       "fullName": "radaiko/twiggy",
       "name": "twiggy",
@@ -8,14 +16,6 @@
       "isOwn": true,
       "commits": 108,
       "lastActivity": "2026-11-28T07:15:53Z"
-    },
-    {
-      "fullName": "radaiko/SnackPilot",
-      "name": "SnackPilot",
-      "owner": "radaiko",
-      "isOwn": true,
-      "commits": 417,
-      "lastActivity": "2026-11-27T22:48:31Z"
     },
     {
       "fullName": "radaiko/personal-notes",
@@ -99,12 +99,12 @@
     0,
     152,
     27,
-    118,
+    140,
+    267,
     235,
-    206,
-    147
+    66
   ],
-  "totalCommits": 913,
+  "totalCommits": 915,
   "activeWeeks": 9,
   "pages": [
     {
