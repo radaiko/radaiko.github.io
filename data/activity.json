@@ -1,6 +1,14 @@
 {
-  "generatedAt": "2026-12-01T16:15:50.697820+00:00",
+  "generatedAt": "2026-12-02T21:43:04.898943+00:00",
   "repos": [
+    {
+      "fullName": "radaiko/SnackPilot",
+      "name": "SnackPilot",
+      "owner": "radaiko",
+      "isOwn": true,
+      "commits": 427,
+      "lastActivity": "2026-12-02T06:24:19Z"
+    },
     {
       "fullName": "radaiko/twiggy",
       "name": "twiggy",
@@ -8,14 +16,6 @@
       "isOwn": true,
       "commits": 117,
       "lastActivity": "2026-12-01T10:05:11Z"
-    },
-    {
-      "fullName": "radaiko/SnackPilot",
-      "name": "SnackPilot",
-      "owner": "radaiko",
-      "isOwn": true,
-      "commits": 419,
-      "lastActivity": "2026-11-28T08:12:40Z"
     },
     {
       "fullName": "radaiko/personal-notes",
@@ -78,7 +78,7 @@
       "name": "orbitar",
       "owner": "radaiko",
       "isOwn": true,
-      "commits": 8,
+      "commits": 5,
       "lastActivity": "2026-09-13T14:50:46Z"
     },
     {
@@ -86,23 +86,23 @@
       "name": "bugs-attack",
       "owner": "radaiko",
       "isOwn": true,
-      "commits": 7,
+      "commits": 2,
       "lastActivity": "2026-09-10T10:37:42Z"
     }
   ],
   "weeklyCommits": [
-    15,
+    7,
     0,
     0,
-    3,
-    6,
-    73,
+    7,
+    2,
     99,
-    35,
-    219,
-    220,
-    193,
-    57
+    76,
+    50,
+    232,
+    218,
+    181,
+    48
   ],
   "totalCommits": 920,
   "activeWeeks": 10,
