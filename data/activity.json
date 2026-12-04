@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T21:43:04.898943+00:00",
+  "generatedAt": "2026-12-04T01:13:22.559080+00:00",
   "repos": [
     {
       "fullName": "radaiko/SnackPilot",
@@ -78,33 +78,25 @@
       "name": "orbitar",
       "owner": "radaiko",
       "isOwn": true,
-      "commits": 5,
-      "lastActivity": "2026-09-13T14:50:46Z"
-    },
-    {
-      "fullName": "radaiko/bugs-attack",
-      "name": "bugs-attack",
-      "owner": "radaiko",
-      "isOwn": true,
       "commits": 2,
-      "lastActivity": "2026-09-10T10:37:42Z"
+      "lastActivity": "2026-09-13T14:50:46Z"
     }
   ],
   "weeklyCommits": [
-    7,
-    0,
-    0,
-    7,
     2,
-    99,
-    76,
-    50,
-    232,
-    218,
-    181,
-    48
+    0,
+    0,
+    8,
+    1,
+    127,
+    52,
+    53,
+    236,
+    214,
+    187,
+    35
   ],
-  "totalCommits": 920,
+  "totalCommits": 915,
   "activeWeeks": 10,
   "pages": [
     {
