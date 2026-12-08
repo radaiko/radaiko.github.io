@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-07T08:35:47.938740+00:00",
+  "generatedAt": "2026-12-08T11:00:57.528589+00:00",
   "repos": [
     {
       "fullName": "radaiko/docs",
       "name": "docs",
       "owner": "radaiko",
       "isOwn": true,
-      "commits": 5,
-      "lastActivity": "2026-12-07T07:54:21Z"
+      "commits": 11,
+      "lastActivity": "2026-12-08T07:53:19Z"
     },
     {
       "fullName": "radaiko/SnackPilot",
@@ -85,18 +85,18 @@
   "weeklyCommits": [
     0,
     0,
-    1,
-    8,
-    35,
-    117,
-    40,
+    3,
+    6,
+    68,
+    96,
+    38,
     220,
-    199,
-    220,
-    56,
-    22
+    219,
+    197,
+    64,
+    13
   ],
-  "totalCommits": 918,
+  "totalCommits": 924,
   "activeWeeks": 10,
   "pages": [
     {
