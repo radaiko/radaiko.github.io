@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T14:55:10.765434+00:00",
+  "generatedAt": "2026-12-13T13:36:44.438589+00:00",
   "repos": [
     {
       "fullName": "radaiko/docs",
@@ -86,18 +86,18 @@
     0,
     0,
     9,
-    0,
-    152,
+    8,
+    144,
     27,
-    127,
-    256,
-    248,
-    77,
+    154,
+    258,
+    231,
+    65,
     17,
     13
   ],
   "totalCommits": 926,
-  "activeWeeks": 9,
+  "activeWeeks": 10,
   "pages": [
     {
       "name": "flagit",
