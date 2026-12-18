@@ -1,6 +1,14 @@
 {
-  "generatedAt": "2026-12-17T06:08:14.551523+00:00",
+  "generatedAt": "2026-12-18T05:37:55.131880+00:00",
   "repos": [
+    {
+      "fullName": "radaiko/device-gateway",
+      "name": "device-gateway",
+      "owner": "radaiko",
+      "isOwn": true,
+      "commits": 72,
+      "lastActivity": "2026-12-17T22:26:33Z"
+    },
     {
       "fullName": "radaiko/docs",
       "name": "docs",
@@ -84,20 +92,20 @@
   ],
   "weeklyCommits": [
     0,
-    7,
-    2,
-    104,
-    71,
-    51,
-    236,
+    8,
+    1,
+    132,
+    47,
+    55,
+    234,
     214,
-    180,
-    48,
+    187,
+    35,
     13,
-    0
+    72
   ],
-  "totalCommits": 926,
-  "activeWeeks": 10,
+  "totalCommits": 998,
+  "activeWeeks": 11,
   "pages": [
     {
       "name": "flagit",
