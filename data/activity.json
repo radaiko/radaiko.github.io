@@ -1,13 +1,21 @@
 {
-  "generatedAt": "2026-12-23T06:16:16.959318+00:00",
+  "generatedAt": "2026-12-24T06:24:05.948673+00:00",
   "repos": [
     {
       "fullName": "radaiko/castellan",
       "name": "castellan",
       "owner": "radaiko",
       "isOwn": true,
-      "commits": 7,
-      "lastActivity": "2026-12-23T06:13:39Z"
+      "commits": 22,
+      "lastActivity": "2026-12-24T05:04:20Z"
+    },
+    {
+      "fullName": "radaiko/SnackPilot",
+      "name": "SnackPilot",
+      "owner": "radaiko",
+      "isOwn": true,
+      "commits": 443,
+      "lastActivity": "2026-12-23T11:02:25Z"
     },
     {
       "fullName": "radaiko/device-gateway",
@@ -32,14 +40,6 @@
       "isOwn": true,
       "commits": 13,
       "lastActivity": "2026-12-08T19:57:04Z"
-    },
-    {
-      "fullName": "radaiko/SnackPilot",
-      "name": "SnackPilot",
-      "owner": "radaiko",
-      "isOwn": true,
-      "commits": 427,
-      "lastActivity": "2026-12-02T06:24:19Z"
     },
     {
       "fullName": "radaiko/twiggy",
@@ -109,18 +109,18 @@
   "weeklyCommits": [
     7,
     2,
-    89,
-    86,
-    45,
-    219,
-    224,
-    179,
-    61,
-    14,
+    105,
+    70,
+    51,
+    236,
+    214,
+    180,
+    48,
+    13,
     0,
-    124
+    155
   ],
-  "totalCommits": 1050,
+  "totalCommits": 1081,
   "activeWeeks": 11,
   "pages": [
     {
