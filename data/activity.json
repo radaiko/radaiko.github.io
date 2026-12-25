@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-24T06:24:05.948673+00:00",
+  "generatedAt": "2026-12-25T06:29:00.236016+00:00",
   "repos": [
     {
       "fullName": "radaiko/castellan",
       "name": "castellan",
       "owner": "radaiko",
       "isOwn": true,
-      "commits": 22,
-      "lastActivity": "2026-12-24T05:04:20Z"
+      "commits": 23,
+      "lastActivity": "2026-12-24T14:51:19Z"
     },
     {
       "fullName": "radaiko/SnackPilot",
@@ -107,21 +107,21 @@
     }
   ],
   "weeklyCommits": [
-    7,
-    2,
-    105,
-    70,
-    51,
-    236,
+    8,
+    1,
+    132,
+    47,
+    55,
+    234,
     214,
-    180,
-    48,
+    187,
+    35,
     13,
-    0,
-    155
+    74,
+    82
   ],
-  "totalCommits": 1081,
-  "activeWeeks": 11,
+  "totalCommits": 1082,
+  "activeWeeks": 12,
   "pages": [
     {
       "name": "flagit",
