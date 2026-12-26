@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-25T06:29:00.236016+00:00",
+  "generatedAt": "2026-12-26T06:15:10.635464+00:00",
   "repos": [
     {
       "fullName": "radaiko/castellan",
       "name": "castellan",
       "owner": "radaiko",
       "isOwn": true,
-      "commits": 23,
-      "lastActivity": "2026-12-24T14:51:19Z"
+      "commits": 30,
+      "lastActivity": "2026-12-25T15:07:30Z"
     },
     {
       "fullName": "radaiko/SnackPilot",
@@ -107,33 +107,27 @@
     }
   ],
   "weeklyCommits": [
-    8,
-    1,
-    132,
-    47,
-    55,
-    234,
-    214,
-    187,
-    35,
+    9,
+    0,
+    149,
+    30,
+    118,
+    226,
+    198,
+    161,
+    22,
     13,
-    74,
-    82
+    103,
+    60
   ],
-  "totalCommits": 1082,
-  "activeWeeks": 12,
+  "totalCommits": 1089,
+  "activeWeeks": 11,
   "pages": [
     {
       "name": "flagit",
       "url": "https://radaiko.github.io/flagit/",
       "description": "Self-hosted in-app ticket system \u2014 users flag issues from inside the app, Hermes dispatches Claude Code to fix them.",
       "language": "Go"
-    },
-    {
-      "name": "Fleetarr",
-      "url": "https://radaiko.github.io/Fleetarr/",
-      "description": "Native SwiftUI (iOS \u00b7 iPadOS \u00b7 macOS) status & activity dashboard for a self-hosted media stack: Sonarr, Radarr, Prowlarr, Seerr, SABnzbd, Plex & Jellyfin.",
-      "language": "Swift"
     },
     {
       "name": "SnackPilot",
