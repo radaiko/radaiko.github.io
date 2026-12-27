@@ -1,13 +1,37 @@
 {
-  "generatedAt": "2026-12-26T06:15:10.635464+00:00",
+  "generatedAt": "2026-12-27T06:01:34.547897+00:00",
   "repos": [
+    {
+      "fullName": "radaiko/Lios",
+      "name": "Lios",
+      "owner": "radaiko",
+      "isOwn": true,
+      "commits": 18,
+      "lastActivity": "2026-12-26T21:02:17Z"
+    },
+    {
+      "fullName": "radaiko/device-gateway",
+      "name": "device-gateway",
+      "owner": "radaiko",
+      "isOwn": true,
+      "commits": 111,
+      "lastActivity": "2026-12-26T11:39:14Z"
+    },
+    {
+      "fullName": "radaiko/Lios-draft-private",
+      "name": "Lios-draft-private",
+      "owner": "radaiko",
+      "isOwn": true,
+      "commits": 5,
+      "lastActivity": "2026-12-26T10:22:12Z"
+    },
     {
       "fullName": "radaiko/castellan",
       "name": "castellan",
       "owner": "radaiko",
       "isOwn": true,
-      "commits": 30,
-      "lastActivity": "2026-12-25T15:07:30Z"
+      "commits": 32,
+      "lastActivity": "2026-12-26T09:20:00Z"
     },
     {
       "fullName": "radaiko/SnackPilot",
@@ -16,14 +40,6 @@
       "isOwn": true,
       "commits": 443,
       "lastActivity": "2026-12-23T11:02:25Z"
-    },
-    {
-      "fullName": "radaiko/device-gateway",
-      "name": "device-gateway",
-      "owner": "radaiko",
-      "isOwn": true,
-      "commits": 107,
-      "lastActivity": "2026-12-22T17:13:42Z"
     },
     {
       "fullName": "radaiko/reqverify",
@@ -109,18 +125,18 @@
   "weeklyCommits": [
     9,
     0,
-    149,
-    30,
-    118,
-    226,
-    198,
-    161,
-    22,
+    152,
+    27,
+    140,
+    263,
+    239,
+    66,
+    17,
     13,
     103,
-    60
+    89
   ],
-  "totalCommits": 1089,
+  "totalCommits": 1118,
   "activeWeeks": 11,
   "pages": [
     {
@@ -128,6 +144,12 @@
       "url": "https://radaiko.github.io/flagit/",
       "description": "Self-hosted in-app ticket system \u2014 users flag issues from inside the app, Hermes dispatches Claude Code to fix them.",
       "language": "Go"
+    },
+    {
+      "name": "Fleetarr",
+      "url": "https://radaiko.github.io/Fleetarr/",
+      "description": "Native SwiftUI (iOS \u00b7 iPadOS \u00b7 macOS) status & activity dashboard for a self-hosted media stack: Sonarr, Radarr, Prowlarr, Seerr, SABnzbd, Plex & Jellyfin.",
+      "language": "Swift"
     },
     {
       "name": "SnackPilot",
