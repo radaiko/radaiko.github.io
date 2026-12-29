@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-28T06:58:12.142579+00:00",
+  "generatedAt": "2026-12-29T07:25:06.365419+00:00",
   "repos": [
     {
       "fullName": "radaiko/Lios",
       "name": "Lios",
       "owner": "radaiko",
       "isOwn": true,
-      "commits": 54,
-      "lastActivity": "2026-12-27T18:14:12Z"
+      "commits": 88,
+      "lastActivity": "2026-12-29T07:21:04Z"
     },
     {
       "fullName": "radaiko/device-gateway",
@@ -118,25 +118,25 @@
       "name": "PocketFoundry",
       "owner": "radaiko",
       "isOwn": true,
-      "commits": 6,
+      "commits": 4,
       "lastActivity": "2026-10-06T20:48:59Z"
     }
   ],
   "weeklyCommits": [
-    8,
-    32,
-    120,
-    40,
-    219,
+    6,
+    60,
+    104,
+    34,
+    224,
+    217,
     199,
-    221,
-    56,
-    21,
-    9,
-    103,
-    125
+    50,
+    26,
+    3,
+    113,
+    149
   ],
-  "totalCommits": 1153,
+  "totalCommits": 1185,
   "activeWeeks": 12,
   "pages": [
     {
