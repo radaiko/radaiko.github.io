@@ -1,13 +1,29 @@
 {
-  "generatedAt": "2026-12-29T07:25:06.365419+00:00",
+  "generatedAt": "2026-12-30T06:51:08.430938+00:00",
   "repos": [
+    {
+      "fullName": "radaiko/castellan",
+      "name": "castellan",
+      "owner": "radaiko",
+      "isOwn": true,
+      "commits": 36,
+      "lastActivity": "2026-12-30T06:16:20Z"
+    },
+    {
+      "fullName": "radaiko/AI-benchmark",
+      "name": "AI-benchmark",
+      "owner": "radaiko",
+      "isOwn": true,
+      "commits": 18,
+      "lastActivity": "2026-12-29T16:59:19Z"
+    },
     {
       "fullName": "radaiko/Lios",
       "name": "Lios",
       "owner": "radaiko",
       "isOwn": true,
-      "commits": 88,
-      "lastActivity": "2026-12-29T07:21:04Z"
+      "commits": 113,
+      "lastActivity": "2026-12-29T12:28:10Z"
     },
     {
       "fullName": "radaiko/device-gateway",
@@ -24,14 +40,6 @@
       "isOwn": true,
       "commits": 5,
       "lastActivity": "2026-12-26T10:22:12Z"
-    },
-    {
-      "fullName": "radaiko/castellan",
-      "name": "castellan",
-      "owner": "radaiko",
-      "isOwn": true,
-      "commits": 32,
-      "lastActivity": "2026-12-26T09:20:00Z"
     },
     {
       "fullName": "radaiko/SnackPilot",
@@ -112,33 +120,31 @@
       "isOwn": true,
       "commits": 1,
       "lastActivity": "2026-10-08T14:41:16Z"
-    },
-    {
-      "fullName": "radaiko/PocketFoundry",
-      "name": "PocketFoundry",
-      "owner": "radaiko",
-      "isOwn": true,
-      "commits": 4,
-      "lastActivity": "2026-10-06T20:48:59Z"
     }
   ],
   "weeklyCommits": [
-    6,
-    60,
-    104,
-    34,
+    2,
+    89,
+    86,
+    45,
+    219,
     224,
-    217,
-    199,
-    50,
-    26,
-    3,
-    113,
-    149
+    179,
+    62,
+    13,
+    0,
+    131,
+    178
   ],
-  "totalCommits": 1185,
-  "activeWeeks": 12,
+  "totalCommits": 1228,
+  "activeWeeks": 11,
   "pages": [
+    {
+      "name": "AI-benchmark-results",
+      "url": "https://radaiko.github.io/AI-benchmark-results/",
+      "description": "Results of a Rust and UI/UX benchmark for models and coding harnesses",
+      "language": "HTML"
+    },
     {
       "name": "flagit",
       "url": "https://radaiko.github.io/flagit/",
