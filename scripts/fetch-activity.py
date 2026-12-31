@@ -17,6 +17,8 @@ from urllib.error import HTTPError
 GITHUB_USER = "radaiko"
 GITHUB_API = "https://api.github.com"
 WEEKS = 12
+# Pages sites hidden from the portfolio docs list.
+HIDDEN_PAGES = {"Fleetarr", "Tectonic", "flagit"}
 OUTPUT = os.path.join(os.path.dirname(__file__), "..", "data", "activity.json")
 
 
@@ -130,7 +132,7 @@ def main():
 
             # Discover GitHub Pages sites
             if repo_info.get("has_pages") and not repo_info.get("fork"):
-                if short_name != f"{GITHUB_USER}.github.io":
+                if short_name != f"{GITHUB_USER}.github.io" and short_name not in HIDDEN_PAGES:
                     pages_sites.append({
                         "name": short_name,
                         "url": f"https://{GITHUB_USER}.github.io/{short_name}/",

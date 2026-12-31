@@ -146,28 +146,10 @@
       "language": "HTML"
     },
     {
-      "name": "flagit",
-      "url": "https://radaiko.github.io/flagit/",
-      "description": "Self-hosted in-app ticket system \u2014 users flag issues from inside the app, Hermes dispatches Claude Code to fix them.",
-      "language": "Go"
-    },
-    {
-      "name": "Fleetarr",
-      "url": "https://radaiko.github.io/Fleetarr/",
-      "description": "Native SwiftUI (iOS \u00b7 iPadOS \u00b7 macOS) status & activity dashboard for a self-hosted media stack: Sonarr, Radarr, Prowlarr, Seerr, SABnzbd, Plex & Jellyfin.",
-      "language": "Swift"
-    },
-    {
       "name": "SnackPilot",
       "url": "https://radaiko.github.io/SnackPilot/",
       "description": "Native iOS & Android app for company cafeteria menu ordering & billing \u2014 shared Rust core (UniFFI) + SwiftUI/Compose.",
       "language": "Rust"
-    },
-    {
-      "name": "Tectonic",
-      "url": "https://radaiko.github.io/Tectonic/",
-      "description": "Browser-based parametric 2D/3D CAD system. Rust WASM geometric kernel. Onshape + Fusion 360 ambition. CAD only, no cloud, no accounts.",
-      "language": "TypeScript"
     }
   ]
 }
