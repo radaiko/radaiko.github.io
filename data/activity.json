@@ -1,21 +1,21 @@
 {
-  "generatedAt": "2026-12-30T06:51:08.430938+00:00",
+  "generatedAt": "2026-12-31T06:52:02.210067+00:00",
   "repos": [
     {
       "fullName": "radaiko/castellan",
       "name": "castellan",
       "owner": "radaiko",
       "isOwn": true,
-      "commits": 36,
-      "lastActivity": "2026-12-30T06:16:20Z"
+      "commits": 45,
+      "lastActivity": "2026-12-30T15:12:19Z"
     },
     {
       "fullName": "radaiko/AI-benchmark",
       "name": "AI-benchmark",
       "owner": "radaiko",
       "isOwn": true,
-      "commits": 18,
-      "lastActivity": "2026-12-29T16:59:19Z"
+      "commits": 54,
+      "lastActivity": "2026-12-30T13:34:15Z"
     },
     {
       "fullName": "radaiko/Lios",
@@ -124,19 +124,19 @@
   ],
   "weeklyCommits": [
     2,
-    89,
-    86,
-    45,
-    219,
-    224,
+    106,
+    69,
+    51,
+    236,
+    215,
     179,
-    62,
+    48,
     13,
     0,
-    131,
-    178
+    155,
+    199
   ],
-  "totalCommits": 1228,
+  "totalCommits": 1273,
   "activeWeeks": 11,
   "pages": [
     {
