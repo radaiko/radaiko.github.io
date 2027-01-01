@@ -1,13 +1,29 @@
 {
-  "generatedAt": "2026-12-31T06:52:02.210067+00:00",
+  "generatedAt": "2027-01-01T07:16:19.848932+00:00",
   "repos": [
     {
       "fullName": "radaiko/castellan",
       "name": "castellan",
       "owner": "radaiko",
       "isOwn": true,
-      "commits": 45,
-      "lastActivity": "2026-12-30T15:12:19Z"
+      "commits": 50,
+      "lastActivity": "2027-01-01T02:14:55Z"
+    },
+    {
+      "fullName": "radaiko/SnackPilot",
+      "name": "SnackPilot",
+      "owner": "radaiko",
+      "isOwn": true,
+      "commits": 460,
+      "lastActivity": "2026-12-31T23:47:40Z"
+    },
+    {
+      "fullName": "radaiko/radaiko.github.io",
+      "name": "radaiko.github.io",
+      "owner": "radaiko",
+      "isOwn": true,
+      "commits": 1,
+      "lastActivity": "2026-12-31T22:15:58Z"
     },
     {
       "fullName": "radaiko/AI-benchmark",
@@ -40,14 +56,6 @@
       "isOwn": true,
       "commits": 5,
       "lastActivity": "2026-12-26T10:22:12Z"
-    },
-    {
-      "fullName": "radaiko/SnackPilot",
-      "name": "SnackPilot",
-      "owner": "radaiko",
-      "isOwn": true,
-      "commits": 443,
-      "lastActivity": "2026-12-23T11:02:25Z"
     },
     {
       "fullName": "radaiko/reqverify",
@@ -112,32 +120,24 @@
       "isOwn": true,
       "commits": 1,
       "lastActivity": "2026-10-09T15:27:31Z"
-    },
-    {
-      "fullName": "radaiko/pocket-match",
-      "name": "pocket-match",
-      "owner": "radaiko",
-      "isOwn": true,
-      "commits": 1,
-      "lastActivity": "2026-10-08T14:41:16Z"
     }
   ],
   "weeklyCommits": [
-    2,
-    106,
-    69,
-    51,
-    236,
-    215,
-    179,
-    48,
+    1,
+    133,
+    46,
+    55,
+    235,
+    213,
+    187,
+    35,
     13,
-    0,
-    155,
-    199
+    80,
+    85,
+    212
   ],
-  "totalCommits": 1273,
-  "activeWeeks": 11,
+  "totalCommits": 1295,
+  "activeWeeks": 12,
   "pages": [
     {
       "name": "AI-benchmark-results",
