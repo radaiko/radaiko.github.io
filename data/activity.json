@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2027-01-01T07:16:19.848932+00:00",
+  "generatedAt": "2027-01-02T06:48:07.280221+00:00",
   "repos": [
     {
       "fullName": "radaiko/castellan",
       "name": "castellan",
       "owner": "radaiko",
       "isOwn": true,
-      "commits": 50,
-      "lastActivity": "2027-01-01T02:14:55Z"
+      "commits": 56,
+      "lastActivity": "2027-01-01T15:02:07Z"
     },
     {
       "fullName": "radaiko/SnackPilot",
@@ -112,32 +112,24 @@
       "isOwn": true,
       "commits": 152,
       "lastActivity": "2026-10-24T06:43:54Z"
-    },
-    {
-      "fullName": "radaiko/hermes-manager",
-      "name": "hermes-manager",
-      "owner": "radaiko",
-      "isOwn": true,
-      "commits": 1,
-      "lastActivity": "2026-10-09T15:27:31Z"
     }
   ],
   "weeklyCommits": [
-    1,
-    133,
-    46,
-    55,
-    235,
-    213,
-    187,
-    35,
+    0,
+    152,
+    27,
+    118,
+    228,
+    196,
+    161,
+    22,
     13,
-    80,
-    85,
-    212
+    103,
+    69,
+    211
   ],
-  "totalCommits": 1295,
-  "activeWeeks": 12,
+  "totalCommits": 1300,
+  "activeWeeks": 11,
   "pages": [
     {
       "name": "AI-benchmark-results",
